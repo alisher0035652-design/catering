@@ -2278,7 +2278,7 @@ def get_dashboard():
                                         Скрыть нулевые
                                     </label>
                                     <select id="createDraftMttSelect" class="border border-gray-300 rounded-md px-3 py-1.5 text-xs font-bold focus:ring-2 focus:ring-amber-500 bg-white"></select>
-                                    <button onclick="createDraftSaleDocument()" class="bg-amber-600 text-white px-3.5 py-1.5 rounded-md text-xs font-bold hover:bg-amber-700 transition flex items-center gap-1 shadow">📄 Создать накладную</button>
+                                    <button onclick="createDraftSaleDocument()" disabled class="bg-gray-400 ... cursor-not-allowed opacity-60 ... shadow">📄 Создать накладную</button>
                                 </div>
                             </div>
                             <div class="overflow-x-auto" style="max-height: 700px;">
